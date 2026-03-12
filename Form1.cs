@@ -11,11 +11,11 @@ using System.Data.SqlClient;
 
 namespace ProjectADO
 {
-    public partial class Form1 : Form
+    public partial class btnUpdateSKS : Form
     {
         SqlConnection conn;
         SqlCommand cmd;
-        public Form1()
+        public btnUpdateSKS()
         {
             InitializeComponent();
         }
