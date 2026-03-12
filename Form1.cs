@@ -38,8 +38,8 @@ namespace ProjectADO
             catch (Exception ex)
             {
                 MessageBox.Show(ex.Message);
+            }
         }
-    }
 
         private void btnHitungMhs_Click(object sender, EventArgs e)
         {
@@ -60,7 +60,7 @@ namespace ProjectADO
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message); 
+                MessageBox.Show(ex.Message);
             }
         }
 
@@ -110,3 +110,4 @@ namespace ProjectADO
             }
         }
     }
+}
