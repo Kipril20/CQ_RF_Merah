@@ -19,5 +19,11 @@ namespace ProjectADO
         {
             InitializeComponent();
         }
+
+        private void Koneksi()
+        {
+            conn = new SqlConnection(
+                "Data Source=RFKATO\\SYRAFKY;Initial Catalog=DBAkademikADO;Integrated Security=True");
+        }
     }
 }
